@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/am-i-nima/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/am-i-nima/)
 
 # Am I Nima - Mod Menu & Cheat Engine Table (.CT)
 
 Nima's Notebook v1.1 mod menu (merge hints, 449-word recipe index, 11 endings), .CT table, and collector save, plus 12,000+ lines of Russian text.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/am-i-nima/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `AmINima-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `AmINima-Trainer.bat`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2c27d93ccf58584b3db85dcf763c74ce543571f1f923f3a77367e9f35a9b3f) · [AmINima-Trainer-RU-v1.1.zip - 1/67](https://www.virustotal.com/gui/file/b996515ea86072d0156afef7307f84d652caa6b3da5df09f3806eb6213eb83fa) · [AmINima-CheatTable-RU-v1.1.zip - 0/64](https://www.virustotal.com/gui/file/19cbe9f1fe8dd3ab06326bd7db760f4368df3256be9cdda21bcae899f7338ed8) · [AmINima-CheatMod-RU-v1.1.zip - 0/72](https://www.virustotal.com/gui/file/0778775111f5e25739f14e062300c00abe63459ec39a66cc85b99e2789999b81)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/am-i-nima/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/am-i-nima/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,16 +37,17 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 # Am I Nima - «Тетрадь Нимы» (Атлас мыслей v1.1), таблица .CT и сохранение
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/am-i-nima/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)**
-
 Внутриигровая **«Тетрадь Нимы»** (Атлас мыслей `v1.1`), русская таблица Cheat Engine (5 базовых строк) и коллекционное сохранение для **Am I Nima** (`v1.0.8`, Windows и Steam Deck / Linux). Работает на оригинале и полностью совместимо с моим русификатором (`v1.5`).
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/am-i-nima/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Мод-меню «Тетрадь Нимы», .CT и сохранение на GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)**
-- **[Таблица .CT и коллекционное сохранение на GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases)**
-- **[Отдельный русификатор текста, шрифтов, рисунков и дневника](https://github.com/neoru-droid/am-i-nima-ru)**
-- **[Страница игры с видео-демо на витрине](https://neoru-droid.github.io/games/am-i-nima/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/am-i-nima/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Am I Nima - «Тетрадь Нимы»](docs/screenshots/cover_wide.png)
 
@@ -68,7 +72,7 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 ## Установка
 
-1. **Windows:** распакуйте `AmINima-Trainer-RU-v1.1.zip`, закройте игру и запустите `AmINima-Trainer.bat (0 .exe)` -> **«Установить мод-меню»**.
+1. **Windows:** распакуйте `AmINima-Trainer-RU-v1.1.zip`, закройте игру и запустите `AmINima-Trainer.bat` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh`.
 3. В игре открывайте «Тетрадь Нимы» клавишей `F1` (или выбранной в настройках) либо `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..5` работают при закрытой тетради.
 4. **Удаление:** запустите установщик снова и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
