@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/am-i-nima/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/am-i-nima/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
 
 # Am I Nima - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Am I Nima - «Тетрадь Нимы» (Атлас мыслей v1.1), таблица .CT и сохранение
 
@@ -40,12 +40,12 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 ## Скачать
 
-- **[Полный выпуск 2-в-1 (русификатор + «Тетрадь Нимы» + .CT + сохранение) на Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)**
+- **[Мод-меню «Тетрадь Нимы», .CT и сохранение на GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)**
 - **[Таблица .CT и коллекционное сохранение на GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases)**
 - **[Отдельный русификатор текста, шрифтов, рисунков и дневника](https://github.com/neoru-droid/am-i-nima-ru)**
 - **[Страница игры с видео-демо на витрине](https://neoru-droid.github.io/games/am-i-nima/)**
 
-![Am I Nima - «Тетрадь Нимы» и русификатор 2-в-1](docs/screenshots/cover_wide.png)
+![Am I Nima - «Тетрадь Нимы»](docs/screenshots/cover_wide.png)
 
 ## Что внутри «Тетради Нимы» (`v1.1`)
 
@@ -91,7 +91,7 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 Заметили баг после патча игры - пишите в [Issues](https://github.com/neoru-droid/am-i-nima-mod-ru/issues).
 
-Предложить свою игру в очередь (`350 ₽`) или заказать разбор вне очереди (`750 ₽`) можно на [Boosty](https://boosty.to/cd_tixo).
+Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
 Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid)
 
