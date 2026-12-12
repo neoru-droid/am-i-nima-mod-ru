@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/am-i-nima/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/am-i-nima/)
 
 # Am I Nima - Mod Menu & Cheat Engine Table (.CT)
 
 Nima's Notebook v1.1 mod menu (merge hints, 449-word recipe index, 11 endings), .CT table, and collector save, plus 12,000+ lines of Russian text.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/am-i-nima/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/am-i-nima/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
 
@@ -26,9 +26,9 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/am-i-nima/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/am-i-nima/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 Внутриигровая **«Тетрадь Нимы»** (Атлас мыслей `v1.1`), русская таблица Cheat Engine (5 базовых строк) и коллекционное сохранение для **Am I Nima** (`v1.0.8`, Windows и Steam Deck / Linux). Работает на оригинале и полностью совместимо с моим русификатором (`v1.5`).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/am-i-nima/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/am-i-nima/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/am-i-nima/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/am-i-nima/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -97,7 +97,7 @@ VirusTotal: [AmINima-RU-v1.8.zip - 5/67](https://www.virustotal.com/gui/file/af2
 
 Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
-Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid)
+Все проекты автора: [каталог на сайте](https://neoru-droid.com/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid)
 
 Лицензия: [MIT](LICENSE)
 
