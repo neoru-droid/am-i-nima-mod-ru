@@ -3,7 +3,7 @@
 
 # Am I Nima - Mod Menu & Cheat Engine Table (.CT)
 
-Nima's Notebook v1.2.1 standalone mod menu (merge hints, 449-word recipe index, 11 endings), .CT table v1.1.1, and collector save for Steam v1.0.19. Works standalone and alongside the Russian translation.
+Nima's Notebook v1.2.2 standalone mod menu (merge hints, 449-word recipe index, 11 endings), .CT table v1.1.2, and collector save for Steam v1.0.24. Works standalone and alongside the Russian translation.
 
 **[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/am-i-nima/)**
 
@@ -13,15 +13,15 @@ Interface: RU (EN update planned)
 
 ## Features
 
-- Nima's Notebook v1.2.1 (standalone): merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)
-- AmINima_RU_v1.1.1.CT table (5 core entries for v1.0.19) and collector save (224 story words and all 11 of 11 endings unlocked)
+- Nima's Notebook v1.2.2 (standalone): merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)
+- AmINima_RU_v1.1.2.CT table (5 core entries for v1.0.24) and collector save (224 story words and all 11 of 11 endings unlocked)
 
 ## Install
 
-1. Download `AmINima-ModMenu-RU-v1.2.1.zip` from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+1. Download `AmINima-ModMenu-RU-v1.2.2.zip` from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
 2. On Windows run `install-manual.bat`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [AmINima-ModMenu-RU-v1.2.1.zip - 0/66](https://www.virustotal.com/gui/file/2ddd9d575ea3142b74d6b521bb90ab78a167931638af8b0fb500c5be895e5af4) · [AmINima-CheatTable-RU-v1.1.1.zip - 0/64](https://www.virustotal.com/gui/file/0c0d5ee81245aa91a318487dac5812b301a506d1b014c30cea7f8afb3d405462) · [AmINima_RU_v1.1.1.CT - 0/60](https://www.virustotal.com/gui/file/6be980711eaaf19cf23c4029bdc65c09fef874a1419f60212151248b5c5e11dd)
+VirusTotal: [AmINima-ModMenu-RU-v1.2.2.zip - 0/67](https://www.virustotal.com/gui/file/448546d712fd6f37d078f2a53f5f79884e001fdd478c457b5ee6395019b57c5b) · [AmINima-CheatTable-RU-v1.1.2.zip - 0/62](https://www.virustotal.com/gui/file/8868f19e9578608bf0c6a628d01e0d5fd94440a58986896203e00b63198cf6ec) · [AmINima_RU_v1.1.2.CT - 0/60](https://www.virustotal.com/gui/file/199c927ebf349a5dbd837d4b556062cf08f581d9e8be96725841181744345a2b)
 
 ## Links
 
@@ -35,9 +35,9 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.1.zip - 0/66](https://www.virustotal.com/gu
 
 <a id="user-content-ru"></a>
 
-# Am I Nima - «Тетрадь Нимы» (Атлас мыслей v1.2.1), таблица .CT и сохранение
+# Am I Nima - «Тетрадь Нимы» (Атлас мыслей v1.2.2), таблица .CT и сохранение
 
-Отдельное внутриигровое мод-меню **«Тетрадь Нимы»** (Атлас мыслей `v1.2.1`), русская таблица Cheat Engine (`v1.1.1`, 5 базовых строк) и коллекционное сохранение для **Am I Nima** (`v1.0.19`, Windows и Steam Deck / Linux). Ставится независимо от перевода, работает на оригинале и полностью совместимо с отдельным русификатором (`am-i-nima-ru` `v1.12`).
+Отдельное внутриигровое мод-меню **«Тетрадь Нимы»** (Атлас мыслей `v1.2.2`), русская таблица Cheat Engine (`v1.1.2`, 5 базовых строк) и коллекционное сохранение для **Am I Nima** (`v1.0.24`, Windows и Steam Deck / Linux). Ставится независимо от перевода, работает на оригинале и полностью совместимо с отдельным русификатором (`am-i-nima-ru` `v1.14`).
 
 **[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/am-i-nima/)**
 
@@ -46,13 +46,13 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.1.zip - 0/66](https://www.virustotal.com/gu
 ## Скачать
 
 - **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/am-i-nima/)**
-- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) (`AmINima-ModMenu-RU-v1.2.1.zip`, `AmINima_RU_v1.1.1.CT`, `AmINima-CheatTable-RU-v1.1.1.zip`)
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) (`AmINima-ModMenu-RU-v1.2.2.zip`, `AmINima_RU_v1.1.2.CT`, `AmINima-CheatTable-RU-v1.1.2.zip`)
 - Отдельный русификатор: [am-i-nima-ru](https://github.com/neoru-droid/am-i-nima-ru)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
-![Am I Nima - «Тетрадь Нимы» v1.2.1](docs/screenshots/cover_wide.png)
+![Am I Nima - «Тетрадь Нимы» v1.2.2](docs/screenshots/cover_wide.png)
 
-## Что внутри «Тетради Нимы» (`v1.2.1`)
+## Что внутри «Тетради Нимы» (`v1.2.2`)
 
 Тетрадь открывается поверх игры как жёлтый разлинованный разворот с родными плашками слов и шрифтами игры (`Caveat`, `Neucha`, `Montserrat`):
 
@@ -73,16 +73,16 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.1.zip - 0/66](https://www.virustotal.com/gu
 
 ## Установка
 
-1. **Windows:** распакуйте `AmINima-ModMenu-RU-v1.2.1.zip`, закройте игру и запустите `install-manual.bat`. Для удаления выполните `install-manual.bat --uninstall`.
+1. **Windows:** распакуйте `AmINima-ModMenu-RU-v1.2.2.zip`, закройте игру и запустите `install-manual.bat`. Для удаления выполните `install-manual.bat --uninstall`.
 2. **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh`.
 3. В игре открывайте «Тетрадь Нимы» клавишей `F1` (или выбранной в настройках) либо `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..5` работают при закрытой тетради.
 4. **Удаление:** запустите `install-manual.bat --uninstall` (или `sh install-steamdeck.sh --uninstall`).
 
-## Таблица Cheat Engine (`AmINima_RU_v1.1.1.CT`)
+## Таблица Cheat Engine (`AmINima_RU_v1.1.2.CT`)
 
 ![Русская таблица Cheat Engine (5 строк) поверх Am I Nima на русском](docs/screenshots/04_ce_live.png)
 
-Таблица для Cheat Engine 7.5+ (`AmINima_RU_v1.1.1.CT` и `AmINima-CheatTable-RU-v1.1.1.zip`) подключается к процессу `Am I Nima.exe` (`v1.0.19`), работает на оригинале и с русификатором: отключение ядовитых мыслей, таймер яда 999 с, ускорение автопропуска диалогов (0.02 с), свободное удаление слов из мозга и снятие запрета выхода из выбора реплики.
+Таблица для Cheat Engine 7.5+ (`AmINima_RU_v1.1.2.CT` и `AmINima-CheatTable-RU-v1.1.2.zip`) подключается к процессу `Am I Nima.exe` (`v1.0.24`), работает на оригинале и с русификатором: отключение ядовитых мыслей, таймер яда 999 с, ускорение автопропуска диалогов (0.02 с), свободное удаление слов из мозга и снятие запрета выхода из выбора реплики.
 
 ## Коллекционное сохранение (`AmINima-Save-RU-v1.0.zip`)
 
