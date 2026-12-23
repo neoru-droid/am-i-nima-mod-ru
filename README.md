@@ -3,7 +3,7 @@
 
 # Am I Nima - Mod Menu & Cheat Engine Table (.CT)
 
-Nima's Notebook v1.2.3 standalone mod menu (merge hints, 449-word recipe index, 11 endings), .CT table v1.1.2, and collector save for Steam v1.0.24. Works standalone and alongside the Russian translation.
+Nima's Notebook v1.2.4 standalone mod menu (merge hints, 449-word recipe index, 11 endings), .CT table v1.1.2, and collector save for Steam v1.0.24. Works standalone and alongside the Russian translation.
 
 **[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/am-i-nima/)**
 
@@ -13,15 +13,15 @@ Interface: RU (EN update planned)
 
 ## Features
 
-- Nima's Notebook v1.2.3 (standalone, safe uninstall without recursive folder deletion): merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)
+- Nima's Notebook v1.2.4 (standalone, hardened reparse/manifest preflight and safe uninstall): merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)
 - AmINima_RU_v1.1.2.CT table (5 core entries for v1.0.24) and collector save (224 story words and all 11 of 11 endings unlocked)
 
 ## Install
 
-1. Download `AmINima-ModMenu-RU-v1.2.3.zip` from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+1. Download `AmINima-ModMenu-RU-v1.2.4.zip` from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
 2. On Windows run `install-manual.bat`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [AmINima-ModMenu-RU-v1.2.3.zip - 0/68](https://www.virustotal.com/gui/file/03408b717c3ab311f27c921c6cd5881a7a59ae55e88613a467c7afa7ebb965b8) · [NeoTrainer.AmINima.dll - 0/69](https://www.virustotal.com/gui/file/3b06058b4294d7241e8684fd24ef065cafaa15cbcaeb781f81d98f5503646602) · [AmINima-CheatTable-RU-v1.1.2.zip - 0/62](https://www.virustotal.com/gui/file/8868f19e9578608bf0c6a628d01e0d5fd94440a58986896203e00b63198cf6ec) · [AmINima_RU_v1.1.2.CT - 0/60](https://www.virustotal.com/gui/file/199c927ebf349a5dbd837d4b556062cf08f581d9e8be96725841181744345a2b)
+VirusTotal: [AmINima-ModMenu-RU-v1.2.4.zip - 0/68](https://www.virustotal.com/gui/file/7457fce9abd9cb07a5e94c6c090973467745e08269c0ad5e6d7bdba01ca52875) · [NeoTrainer.AmINima.dll - 0/70](https://www.virustotal.com/gui/file/d0a310f0f5b43e663224449d092c3248b89c19bdc722dbb64fe52684d536bb3e) · [AmINima-CheatTable-RU-v1.1.2.zip - 0/62](https://www.virustotal.com/gui/file/8868f19e9578608bf0c6a628d01e0d5fd94440a58986896203e00b63198cf6ec) · [AmINima_RU_v1.1.2.CT - 0/60](https://www.virustotal.com/gui/file/199c927ebf349a5dbd837d4b556062cf08f581d9e8be96725841181744345a2b)
 
 ## Links
 
@@ -35,9 +35,9 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.3.zip - 0/68](https://www.virustotal.com/gu
 
 <a id="user-content-ru"></a>
 
-# Am I Nima - «Тетрадь Нимы» (Атлас мыслей v1.2.3), таблица .CT и сохранение
+# Am I Nima - «Тетрадь Нимы» (Атлас мыслей v1.2.4), таблица .CT и сохранение
 
-Отдельное внутриигровое мод-меню **«Тетрадь Нимы»** (Атлас мыслей `v1.2.3`, внутри окна отображается версия неизменённой DLL `v1.2.2`), русская таблица Cheat Engine (`v1.1.2`, 5 базовых строк) и коллекционное сохранение для **Am I Nima** (`v1.0.24`, Windows и Steam Deck / Linux). Ставится независимо от перевода, работает на оригинале и полностью совместимо с отдельным русификатором (`am-i-nima-ru` `v1.15`).
+Отдельное внутриигровое мод-меню **«Тетрадь Нимы»** (Атлас мыслей `v1.2.4`), русская таблица Cheat Engine (`v1.1.2`, 5 базовых строк) и коллекционное сохранение для **Am I Nima** (`v1.0.24`, Windows и Steam Deck / Linux). Ставится независимо от перевода, работает на оригинале и полностью совместимо с отдельным русификатором (`am-i-nima-ru` `v1.15`).
 
 **[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/am-i-nima/)**
 
@@ -46,13 +46,13 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.3.zip - 0/68](https://www.virustotal.com/gu
 ## Скачать
 
 - **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/am-i-nima/)**
-- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) (`AmINima-ModMenu-RU-v1.2.3.zip`, `AmINima_RU_v1.1.2.CT`, `AmINima-CheatTable-RU-v1.1.2.zip`)
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/am-i-nima-mod-ru/releases/latest) (`AmINima-ModMenu-RU-v1.2.4.zip`, `AmINima_RU_v1.1.2.CT`, `AmINima-CheatTable-RU-v1.1.2.zip`)
 - Отдельный русификатор: [am-i-nima-ru](https://github.com/neoru-droid/am-i-nima-ru)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
-![Am I Nima - «Тетрадь Нимы» v1.2.3](docs/screenshots/cover_wide.png)
+![Am I Nima - «Тетрадь Нимы» v1.2.4](docs/screenshots/cover_wide.png)
 
-## Что внутри «Тетради Нимы» (`v1.2.3`)
+## Что внутри «Тетради Нимы» (`v1.2.4`)
 
 Тетрадь открывается поверх игры как жёлтый разлинованный разворот с родными плашками слов и шрифтами игры (`Caveat`, `Neucha`, `Montserrat`):
 
@@ -73,7 +73,7 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.3.zip - 0/68](https://www.virustotal.com/gu
 
 ## Установка
 
-1. **Windows:** распакуйте `AmINima-ModMenu-RU-v1.2.3.zip`, закройте игру и запустите `install-manual.bat`. Для удаления выполните `install-manual.bat --uninstall` (с проверкой контрольных сумм и симлинков, посторонние файлы сохраняются).
+1. **Windows:** распакуйте `AmINima-ModMenu-RU-v1.2.4.zip`, закройте игру и запустите `install-manual.bat`. Для удаления выполните `install-manual.bat --uninstall` (с полной проверкой контрольных сумм, манифеста и симлинков/junction, посторонние файлы сохраняются).
 2. **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh`.
 3. В игре открывайте «Тетрадь Нимы» клавишей `F1` (или выбранной в настройках) либо `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..5` работают при закрытой тетради.
 4. **Удаление:** запустите `install-manual.bat --uninstall` (или `sh install-steamdeck.sh --uninstall`).
