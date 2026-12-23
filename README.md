@@ -13,7 +13,7 @@ Interface: RU (EN update planned)
 
 ## Features
 
-- Nima's Notebook v1.2.4 (standalone, hardened reparse/manifest preflight and safe uninstall): merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)
+- Nima's Notebook v1.2.4 (standalone, safe one-click uninstall that preserves user files): merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)
 - AmINima_RU_v1.1.2.CT table (5 core entries for v1.0.24) and collector save (224 story words and all 11 of 11 endings unlocked)
 
 ## Install
@@ -73,7 +73,7 @@ VirusTotal: [AmINima-ModMenu-RU-v1.2.4.zip - 0/68](https://www.virustotal.com/gu
 
 ## Установка
 
-1. **Windows:** распакуйте `AmINima-ModMenu-RU-v1.2.4.zip`, закройте игру и запустите `install-manual.bat`. Для удаления выполните `install-manual.bat --uninstall` (с полной проверкой контрольных сумм, манифеста и симлинков/junction, посторонние файлы сохраняются).
+1. **Windows:** распакуйте `AmINima-ModMenu-RU-v1.2.4.zip`, закройте игру и запустите `install-manual.bat`. Для удаления выполните `install-manual.bat --uninstall` (возвращает оригинальные файлы игры и сохраняет сторонние файлы).
 2. **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh`.
 3. В игре открывайте «Тетрадь Нимы» клавишей `F1` (или выбранной в настройках) либо `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..5` работают при закрытой тетради.
 4. **Удаление:** запустите `install-manual.bat --uninstall` (или `sh install-steamdeck.sh --uninstall`).
